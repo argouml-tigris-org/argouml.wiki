@@ -11,3 +11,8 @@ A description on how some of the repositories are treated when moving to github.
 
 * branches from the argouml-db project are not preserved. The svn to git conversion tool fails when a branch name contains a space.
 * The argouml-groovy project was probably never converted to SVN and I can't connect on CVS. I consider its contents lost.
+
+# Notes
+Everything moves to github. When the transition is complete, nothing on tigris.org is used or needed. Rationale: There is a risk that tigris will be shut down.
+
+The status of the old developer wiki in the argoul.tigris.org project is unclear. Relevant and applicable parts should be moved to this wiki.
