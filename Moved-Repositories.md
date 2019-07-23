@@ -10,6 +10,7 @@ A description on how some of the repositories are treated when moving to github.
 # Exceptions
 
 * branches from the argouml-db project are not preserved. The svn to git conversion tool fails when a branch name contains a space.
+* The argouml-groovy project was probably never converted to SVN and I can't connect on CVS. I consider its contents lost.
 
 # Then
 
