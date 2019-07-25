@@ -18,9 +18,9 @@ List of repositories in the manifest git repository. The format is a repo input 
 Changes are discussed, reviewed and verified at gerrithub before submit to the master branch. For the time being, submit is done by Linus Tolke. Pull requests on github are not submitted.
 
 # Instructions for developers of ArgoUML
-Wiki in the argouml-tigris-org/argouml project (this wiki) referenced from README.md at the top of each project. Some old versions of the instructions in web-page form are available in the Github pages of the organization.
+Wiki in the argouml-tigris-org/argouml project (this wiki https://github.com/argouml-tigris-org/argouml/wiki) referenced from README.md at the top of each project. This contain instructions and notes from the project leader.
 
-Changes to this information is reviewed and discussed as Pull requests on github for the argouml-tigris-org/argouml.wiki.git repository and the argouml-tigris-org/argouml-tigris-org.github.io.git repository, respectively.
+Instructions in web-page form are available in the Github pages of the organization https://argouml-tigris-org.github.io. Changes to this is reviewed and discussed as Pull requests on github for the argouml-tigris-org/argouml-tigris-org.github.io.git repository.
 
 # Information for users
 We have nothing except the very old stuff in the Github Pages of the organization such as Tour. The very old stuff comes from the web pages of the argouml.tigris.org project. The old www.argouml-users.net site with Forum is no longer working.
