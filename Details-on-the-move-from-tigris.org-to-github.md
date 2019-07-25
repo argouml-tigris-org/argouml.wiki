@@ -14,6 +14,7 @@ A description on how some of the repositories are treated when moving to github.
 * The argouml-groovy project was probably never converted to SVN and I can't connect on CVS. I consider its contents lost.
 * The history of the www pages of the argouml-gen project is excluded from the argouml-gen Git Repository.
 * The projects with i18n (argouml-COUNTRYCODE.tigris.org) will have their Github repository renamed to argouml-tigris-org/argouml-i18n-COUNTRYCODE.
+* The following projects are considered empty and not moved: argouml-ada, argouml-atl, argouml-ca, argouml-delphi, argouml-hi, argouml-ja, argouml-javascript, argouml-niem, argouml-pascal, and argouml-tr.
 
 # Notes
 Everything moves to github. When the transition is complete, nothing on tigris.org is used or needed. Rationale: There is a risk that tigris will be shut down.
