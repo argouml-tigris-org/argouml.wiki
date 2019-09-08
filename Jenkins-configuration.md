@@ -5,7 +5,7 @@
 
 ## The following programs are required to be installed on top of the Ubuntu for this to work
 
-* jenkins (with Gerrit Code Review plugin without any Github plugin). 
+* jenkins (with Pipeline Maven Plugin and Gerrit Code Review plugin. Github plugins not used). 
 * git
 * maven
 * docker (for some reason the snap version doesn't work).
