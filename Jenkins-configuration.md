@@ -1,11 +1,10 @@
 # The Jenkins server
 
 * Ubuntu18 running in a virtualbox
-* apparmor uninstalled => no snap => install jenkins using apt.
 
 ## The following programs are required to be installed on top of the Ubuntu for this to work
 
-* jenkins (with Pipeline Maven Plugin and Gerrit Code Review plugin. Github plugins not used). 
+* jenkins (with Pipeline Maven Integration Plugin and Gerrit Code Review plugin. Github plugins not used). 
 * git
 * maven
 * docker (for some reason the snap version doesn't work).
@@ -14,12 +13,26 @@
 
 Docker:
 ```
-docker pull maven:3-ibmjava-8
-docker volume create --name maven-repo
+sudo docker pull maven:3-ibmjava-8
+sudo docker volume create --name maven-repo
 ```
 
 Jenkins:
 
+If running jenkins in docker
+```
+sudo docker volume create --name jenkins-data
+sudo docker pull jenkinsci/blueocean
+```
+starting with
+```
+sudo docker run -u root --rm -d -p 8080:8080 \
+    -v jenkins-data:/var/jenkins_home \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    --name jenkins \
+    jenkinsci/blueocean
+```
+else unistall apparmor and
 ```
 sudo usermod -a -G docker jenkins
 ```
