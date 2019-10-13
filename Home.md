@@ -1,2 +1,2 @@
 # Welcome to the argouml wiki!
-The current information is a little random. Maybe eventually this will be cleared up.
+The current information is a little random. This reflects the thoughts and ambitions of the project leader in an attempt to document the status of the project and especially the move to Github.
