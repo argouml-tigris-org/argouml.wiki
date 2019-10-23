@@ -1,15 +1,23 @@
 # The Jenkins server
 
+## Purpose and what you can expect
+
+Verification of gerrithub changes polled every 8 hours.
+
+Update of mvn site and deploy of snapshots (not in place).
+
+## How the Jenkins server is set up
+
 * Ubuntu18 running in a virtualbox
 
-## The following programs are required to be installed on top of the Ubuntu for this to work
+### The following programs are required to be installed on top of the Ubuntu for this to work
 
 * jenkins (with Pipeline Maven Integration Plugin and Gerrit Code Review plugin. Github plugins not used). 
 * git
 * maven
 * docker (for some reason the snap version doesn't work).
 
-## The following tool configuration is required:
+### The following tool configuration is required:
 
 Docker:
 ```
