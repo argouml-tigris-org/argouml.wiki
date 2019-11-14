@@ -44,5 +44,6 @@ else unistall apparmor and
 ```
 sudo usermod -a -G docker jenkins
 ```
-* One multibranch job with a Gerrit Source for each gerrit project, configured against  https://review.gerrithub.io/argouml-tigris-org/argouml, https://review.gerrithub.io/argouml-tigris-org/argouml-csharp, ...
+* One multibranch job with a Gerrit Source for each gerrit project, configured against  https://review.gerrithub.io/argouml-tigris-org/argouml, https://review.gerrithub.io/argouml-tigris-org/argouml-csharp, ... This uses Jenkinsfile in each of the projects to build gerrithub changes.
 * Credentials set-up in Jenkins matching the user that is responsible for the verification in Gerrithub. The group ArgoUML-verifiers is set up and allowed to Score verifications in all argouml projects. The user doing the verification must be a member.
+* One Github job configured against the argouml-tigris-org organization using scripts in the argouml-gen project. This builds the master branch only and publishes the maven site in the gh-pages branch in each project.
