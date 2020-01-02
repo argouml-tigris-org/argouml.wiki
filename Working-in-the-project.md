@@ -7,9 +7,10 @@ Here is a brief description on how to use the CM tools to make improvements to A
 1. Build and test.
 1. Commit the change.
 1. `repo upload` # Upload your work for review.
-1. Monitor the created changes at https://review.gerrithub.io. This could involve making more changes, `git commit --amend` and `repo upload` a patched change.
-1. Eventually the change is Code-Reviewed and Verified and Submitted. If a change is not immediately commented on Code-Reviewed and Verified, mail Linus.
-1. For details on how to move around between branches to work on other changes while waiting, see the repo documentation.
+1. Within 8 hours the automatic verifier should have compiled and run all tests and mark the change as Verified.  You will get mails with the progress. If not, mail Linus that is monitoring this.
+1. Monitor any comments on the change at https://review.gerrithub.io. To address these, make more changes, `git commit --amend` and `repo upload` an update of the change.
+1. Eventually the change is Verified, Code-Reviewed, and Submitted. If a change is not commented or Code-Reviewed and Submitted, mail Linus.
+1. For details on how to rebase or move around between branches to work on other changes while waiting, see the repo documentation.
 
 # Review work
 1. Go to https://review.gerrithub.io
