@@ -1,4 +1,4 @@
-This is the list of where artifacts in the project are stored and maintained. It is especially needed now when we are standing between the old location (tigris.org) and the new (Github). I will include the old locations when explaining where things came from.
+This is the list of where artifacts in the project are stored and maintained. It is especially needed now when we are standing between the old location (tigris.org) and the new (Github). It might be confusing since it describes where stuff is located based on where it came from, on Tigris, the old site.
 
 # Big plan
 Store everything on github. Gerrithub is used for code reviews.
@@ -15,7 +15,9 @@ Additional features include:
 
 List of repositories in the manifest git repository. The format is a repo input file.
 
-Changes are discussed, reviewed and verified at gerrithub before submit to the master branch. For the time being, submit is done by Linus Tolke. Any pull requests on Github will be imported to gerrithub, verified and reviewed there.
+Changes are discussed, reviewed and verified at gerrithub before submit to the master branch. Verification is done by a box that is run by Linus Tolke. For the time being, submit is done by Linus Tolke.
+
+Any pull requests on Github will be imported to gerrithub, verified and reviewed there.
 
 # Instructions for developers of ArgoUML
 [Wiki in the argouml-tigris-org/argouml project](https://github.com/argouml-tigris-org/argouml/wiki) referenced from README.md at the top of each project. This is the go-to location for developer information. It contains links to instructions and notes.
@@ -34,11 +36,14 @@ We have no new mailing lists. Instead a [Dev Teams in the argouml-tigris-org org
 Rationale: The old member lists at Tigris cannot be easily moved. The old mailing lists at Tigris cannot be easily moved and is probably mostly stale mail addresses.
 
 # Published built information
-Snapshots published to Maven repository (this is only the plan, the build server does not do this yet).
+Snapshots are published to Maven repository.
 
-Maven sites published in Github Pages at https://argouml-tigris-org.github.io/. This replaces the old build server scripts storing information in the argouml-stats.tigris.org project.
+Maven sites are published in Github Pages at https://argouml-tigris-org.github.io/. This replaces the old build server scripts storing information in the argouml-stats.tigris.org project.
 
-Unclear:
+Linus Tolke is running the box that does this. Scripts are in the argouml-gen repository.
+
+# Unclear
+The following things are still unclear:
 * Release process.
 * Where to publish maven versioned artifacts.
 * If we should publish all old releases (from argouml-downloads.tigris.org).
