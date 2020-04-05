@@ -45,5 +45,13 @@ else unistall apparmor and
 sudo usermod -a -G docker jenkins
 ```
 * One multibranch job with a Gerrit Source for each gerrit project, configured against  https://review.gerrithub.io/argouml-tigris-org/argouml, https://review.gerrithub.io/argouml-tigris-org/argouml-csharp, ... This uses Jenkinsfile in each of the projects to build gerrithub changes.
-* Credentials set-up in Jenkins matching the user that is responsible for the verification in Gerrithub. The group ArgoUML-verifiers is set up and allowed to Score verifications in all argouml projects. The user doing the verification must be a member.
 * One Github job configured against the argouml-tigris-org organization using scripts in the argouml-gen project. This builds the master branch only and publishes the maven site in the gh-pages branch in each project.
+
+### Setting this virtual host up automatically
+There is an ambition to set this up more or less automatically using vagrant and ansible.
+
+### Credentials in Jenkins
+The following credentials are needed in the global Store scoped to Jenkins in the global domain for the set-up to work:
+* ID: gerrithub-user (Gerrithub User for Verification) with the user name and  password of the github user that i member of the ArgoUML-verifiers group on gerrithub. This is used by the gerritReview command to Verify a change.
+* ID: github (Scripted user for Github) with the user name and token created to allow token identification on github. This is used to upload gh-pages from the github-organization jobs.
+* ID: sonatype (User for uploading snapshots.) with the user name and password used to upload snapshots at sonatype.
