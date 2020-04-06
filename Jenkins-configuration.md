@@ -51,7 +51,24 @@ sudo usermod -a -G docker jenkins
 There is an ambition to set this up more or less automatically using vagrant and ansible.
 
 ### Credentials in Jenkins
-The following credentials are needed in the global Store scoped to Jenkins in the global domain for the set-up to work:
-* ID: gerrithub-user (Gerrithub User for Verification) with the user name and  password of the github user that i member of the ArgoUML-verifiers group on gerrithub. This is used by the gerritReview command to Verify a change.
-* ID: github (Scripted user for Github) with the user name and token created to allow token identification on github. This is used to upload gh-pages from the github-organization jobs.
-* ID: sonatype (User for uploading snapshots.) with the user name and password used to upload snapshots at sonatype.
+Add a Maven settings file called github.
+Add a Maven settings file called sonatype.
+Add a Credentials System called System.
+In the Store scoped to Jenkins, in the Global credentials do Add Credentials for these three credentials:
+ * Gerrithub User for Verification:
+    This is used by the gerritReview command to Verify a change.
+    * Kind: Username with password
+    * Scope: Global
+    * Username: the user name of the github user that is member of the ArgoUML-verifiers group on gerrithub. 
+    * Password: The HTTP Credentials of the user on gerrithub.
+    * ID: gerrithub-user
+    * Description as above.
+ * Scripted user for Github:
+    This is used to upload gh-pages from the github-organization jobs.
+    * Kind: Username with password
+    * Scope: Global
+    * Username: the user name of the github user that is member of the acting-from-scripts group (secret) on github. 
+    * Password: The Personal access token of the user on github.
+    * ID: github
+    * Description as above.
+ * ID: sonatype (User for uploading snapshots.) with the user name and password used to upload snapshots at sonatype.
