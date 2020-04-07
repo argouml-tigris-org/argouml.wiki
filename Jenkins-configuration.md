@@ -51,8 +51,8 @@ sudo usermod -a -G docker jenkins
 There is an ambition to set this up more or less automatically using vagrant and ansible.
 
 ### Credentials in Jenkins
-Add a Maven settings file called github.
-Add a Maven settings file called sonatype.
+Add a Maven settings file with ID: github.
+Add a Maven settings file with ID: sonatype.
 Add a Credentials System called System.
 In the Store scoped to Jenkins, in the Global credentials do Add Credentials for these three credentials:
  * Gerrithub User for Verification:
