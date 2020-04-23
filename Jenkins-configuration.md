@@ -68,7 +68,7 @@ In the Store scoped to Jenkins, in the Global credentials do Add Credentials for
     * Kind: Username with password
     * Scope: Global
     * Username: the user name of the github user that is member of the acting-from-scripts group (secret) on github. 
-    * Password: The Personal access token of the user on github.
+    * Password: The Personal access token of the user on github. This token requires the repo and user:email scopes.
     * ID: github
     * Description as above.
  * ID: sonatype (User for uploading snapshots.) with the user name and password used to upload snapshots at sonatype.
