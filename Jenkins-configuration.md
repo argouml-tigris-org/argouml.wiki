@@ -4,56 +4,21 @@
 
 Verification of gerrithub changes polled every 8 hours.
 
-Update of mvn site and deploy of snapshots (not in place).
+Update of mvn site and deploy of snapshots.
 
 ## How the Jenkins server is set up
 
-* Ubuntu18 running in a virtualbox
+Using vagrant and ansible.
 
-### The following programs are required to be installed on top of the Ubuntu for this to work
-
-* jenkins (with Pipeline Maven Integration Plugin and Gerrit Code Review plugin. Github plugins not used). 
-* git
-* maven
-* docker (for some reason the snap version doesn't work).
-
-### The following tool configuration is required:
-
-Docker:
-```
-sudo docker pull maven:3-ibmjava-8
-sudo docker volume create --name maven-repo
-```
-
-Jenkins:
-
-If running jenkins in docker
-```
-sudo docker volume create --name jenkins-data
-sudo docker pull jenkinsci/blueocean
-```
-starting with
-```
-sudo docker run -u root --rm -d -p 8080:8080 \
-    -v jenkins-data:/var/jenkins_home \
-    -v /var/run/docker.sock:/var/run/docker.sock \
-    --name jenkins \
-    jenkinsci/blueocean
-```
-else unistall apparmor and
-```
-sudo usermod -a -G docker jenkins
-```
-* One multibranch job with a Gerrit Source for each gerrit project, configured against  https://review.gerrithub.io/argouml-tigris-org/argouml, https://review.gerrithub.io/argouml-tigris-org/argouml-csharp, ... This uses Jenkinsfile in each of the projects to build gerrithub changes.
-* One Github job configured against the argouml-tigris-org organization using scripts in the argouml-gen project. This builds the master branch only and publishes the maven site in the gh-pages branch in each project.
-
-### Setting this virtual host up automatically
-There is an ambition to set this up more or less automatically using vagrant and ansible.
+1. The argouml-gen repo, setup/vbox contains an 01_install.sh that contains the required pckages.
+2. Use vagrant to set-up and start.
+3. Add credentials to Jenkins (see below).
 
 ### Credentials in Jenkins
-Add a Maven settings file with ID: github.
-Add a Maven settings file with ID: sonatype.
-Add a Credentials System called System.
+* Add a Maven settings file with ID: github.
+* Add a Maven settings file with ID: sonatype.
+* Add a Credentials System called System.
+
 In the Store scoped to Jenkins, in the Global credentials do Add Credentials for these three credentials:
  * Gerrithub User for Verification:
     This is used by the gerritReview command to Verify a change.
