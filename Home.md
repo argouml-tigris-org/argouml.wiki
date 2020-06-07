@@ -16,7 +16,7 @@ There hasn't really been any development since 2014.
 Short summary on how to contribute to the project using github and gerrithub:
 * Push changes towards master to gerrithub.
 * One commit per fix. Code clean-up in separate commits (gerrithub will make each commit into a change).
-* There is a prepared configuration file for [repo or git-repo](https://gerrit.googlesource.com/git-repo/), see [the instructions on Working in the project](https://github.com/argouml-tigris-org/argouml/wiki/Working-in-the-project).
+* There is a prepared configuration file for [repo or git-repo](https://gerrit.googlesource.com/git-repo/), see [[the instructions on Working in the project|wiki/Working-in-the-project]].
 * Join the discussions in [the dev Team](https://github.com/orgs/argouml-tigris-org/teams/dev).
 * Work with Issues for the appropriate repository on Github, create new issues for things you want fixed, implement fixes for issues you find interesting.
 
