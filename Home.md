@@ -6,9 +6,9 @@ Project leader since 2001 is Linus Tolke.
 There hasn't really been any development since 2014.
 
 # Resources
-* Using ArgoUML: http://argouml.tigris.org/documentation/
+* Using ArgoUML: https://argouml-tigris-org.github.io/tigris/argouml/documentation/
 * Maven sites: https://argouml-tigris-org.github.io/sites.html
-* Old homepage: http://argouml.tigris.org
+* Old homepage no longer working: http://argouml.tigris.org
 * Copy of old wiki: https://argouml-tigris-org.github.io/tigris/wiki-argouml/wiki/
 * Copy of sites from tigris.org: https://argouml-tigris-org.github.io/
 
