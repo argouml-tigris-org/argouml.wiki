@@ -1,5 +1,7 @@
-Here is a brief description on how to use the CM tools to make improvements to ArgoUML.
+Here is a brief description on how to use the CM tools to make improvements to ArgoUML. This has only been tested on a Linux host even though the description is fairly general. If you manage to do this on Windows or Mac, please add some pointers on how to improve the description.
+
 # Normal development cycle
+(This requires the Setup of the environment)
 1. `repo sync` # to get all changes from upstream.
 1. `repo start `_your_local_topic_branch_name_` --all` # Create a branch to work on.
 1. `cd argouml` # Work in the projects in turn.
@@ -10,15 +12,15 @@ Here is a brief description on how to use the CM tools to make improvements to A
 1. Within 8 hours the automatic verifier should have compiled and run all tests and mark the change as Verified.  You will get mails with the progress. If not, mail Linus that is monitoring this.
 1. Monitor any comments on the change at https://review.gerrithub.io. To address these, make more changes, `git commit --amend` and `repo upload` an update of the change.
 1. Eventually the change is Verified, Code-Reviewed, and Submitted. If a change is not commented or Code-Reviewed and Submitted, mail Linus.
-1. For details on how to rebase, move around between branches to work on other changes while waiting, or abandon a change, see the repo documentation.
+1. For details on how to rebase, move around between branches to work on other changes while waiting, or abandon a change, see the repo documentation (`repo help`).
 
 # Review work
 1. Go to https://review.gerrithub.io
 1. Find all argouml-tigris-org projects.
 1. Comment on all suggested changes and give them their score.
 
-# Setup the environment
-1. Install git, repo, ssh, maven
+# Setup of the environment
+1. Install git, repo, ssh, maven.
 1. Unless you have done so before, create your github.com account and set up the ssh key.
 1. Unless you have done so before, create your gerrithub.io account with your github.com credentials.
 1. Configure ssh to use your github user name when contacting gerrithub 
