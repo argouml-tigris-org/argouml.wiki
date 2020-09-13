@@ -15,10 +15,6 @@ Using vagrant and ansible.
 3. Add credentials to Jenkins (see below).
 
 ### Credentials in Jenkins
-* Add a Maven settings file with ID: github.
-* Add a Maven settings file with ID: sonatype.
-* Add a Credentials System called System.
-
 In the Store scoped to Jenkins, in the Global credentials do Add Credentials for these three credentials:
  * Gerrithub User for Verification:
     This is used by the gerritReview command to Verify a change.
@@ -37,3 +33,8 @@ In the Store scoped to Jenkins, in the Global credentials do Add Credentials for
     * ID: github
     * Description as above.
  * ID: sonatype (User for uploading snapshots.) with the user name and password used to upload snapshots at sonatype.
+
+* Add a Maven settings file with ID: github. Add the Server Credentials for Scripted user for Github with ServerId github.
+* Add a Maven settings file with ID: sonatype. Add the Server Credentials for User for uploading snapshots with ServerId sonatype-nexus-snapshots.
+* Add a Credentials System called System.
+
