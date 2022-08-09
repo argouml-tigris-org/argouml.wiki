@@ -16,7 +16,7 @@ Update of mvn site and deploy of snapshots.
 
 ### Using the snap of jenkins:
 
-This is not currently working because of problems with getting a consistent set of modules loaded in Jenkins.
+This currently requires the latest/beta channel of Jenkins (2.325) because of problems with getting a working set of modules loaded in Jenkins.
 
 1. Install the snap version of jenkins `sudo snap install jenkins --classic`
 2. Add the following modules in the wizard:
@@ -44,6 +44,7 @@ This is not currently working because of problems with getting a consistent set 
    * Docker Commons `docker-commons`
    * Gerrit Code Review `gerrit-code-review`
    * Pipeline Maven Integration `pipeline-maven`
+   * Remote Jenkinsfile Plugin `remote-file`
 1. Create the credentials according to the description below.
 1. Copy the configuration files:
    * `sudo cp -r setup/vbox/provisioning/jenkins-jobs/{argouml-for-gerrithub,github-organization} /var/snap/jenkins/current/jobs/`
