@@ -8,11 +8,46 @@ Update of mvn site and deploy of snapshots.
 
 ## How the Jenkins server is set up
 
-Using vagrant and ansible.
+### Using vagrant and ansible:
 
 1. The argouml-gen repo, setup/vbox contains an 01_install.sh that contains the required pckages.
 2. Use vagrant to set-up and start.
 3. Add credentials to Jenkins (see below).
+
+### Using the snap of jenkins:
+
+This is not currently working because of problems with getting a consistent set of modules loaded in Jenkins.
+
+1. Install the snap version of jenkins `sudo snap install jenkins --classic`
+2. Add the following modules in the wizard:
+   * Folders `cloudbees-folder`
+   * OWASP Markup Formatter `antisamy-markup-formatter`
+   * Build Timeout `build-timeout`
+   * Config File Provider `config-file-provider`
+   * Credentials Binding `credentials-binding`
+   * Timestamper `timestamper`
+   * Workspace Cleanup `ws-cleanup`
+   * JUnit `junit`
+   * Warnings Next Generation `warnings-ng`
+   * Pipeline `workflow-aggregator`
+   * GitHub Branch Source `github-branch-source`
+   * Pipeline: Stage View `pipeline-stage-view`
+   * Conditional BuildStep `conditional-buildstep`
+   * Multijob `jenkins-multijob-plugin`
+   * Parameterized Trigger `parameterized-trigger`
+   * Git `git`
+   * GitHub `github`
+   * Matrix Project `matrix-project`
+   * Mailer `mailer`
+1. Add the following plugins to Jenkins:
+   * Docker Pipeline `docker-workflow`
+   * Docker Commons `docker-commons`
+   * Gerrit Code Review `gerrit-code-review`
+   * Pipeline Maven Integration `pipeline-maven`
+1. Create the credentials according to the description below.
+1. Copy the configuration files:
+   * `sudo cp -r setup/vbox/provisioning/jenkins-jobs/{argouml-for-gerrithub,github-organization} /var/snap/jenkins/current/jobs/`
+1. In Jenkins: Reload the configuration from disk.
 
 ### Credentials in Jenkins
 In the Store scoped to Jenkins, in the Global credentials do Add Credentials for these three credentials:
