@@ -18,7 +18,7 @@ Update of mvn site and deploy of snapshots.
 
 This currently requires the latest/beta channel of Jenkins (2.325) because of problems with getting a working set of modules loaded in Jenkins.
 
-1. Install the snap version of jenkins `sudo snap install jenkins --classic`
+1. Install the snap version of jenkins `sudo snap install jenkins --classic` and docker.
 2. Add the following modules in the wizard:
    * Folders `cloudbees-folder`
    * OWASP Markup Formatter `antisamy-markup-formatter`
@@ -46,9 +46,12 @@ This currently requires the latest/beta channel of Jenkins (2.325) because of pr
    * Pipeline Maven Integration `pipeline-maven`
    * Remote Jenkinsfile Plugin `remote-file`
 1. Create the credentials according to the description below.
+1. Create the volume maven-repo in docker `docker volume create maven-repo` and set the rights on it `docker run --rm -v maven-repo:/mr maven:3-ibmjava-8 chmod 777 /mr`.
 1. Copy the configuration files:
    * `sudo cp -r setup/vbox/provisioning/jenkins-jobs/{argouml-for-gerrithub,github-organization} /var/snap/jenkins/current/jobs/`
 1. In Jenkins: Reload the configuration from disk.
+1. In the `github-organization` job scan and then run the found jobs in the following order: `tools`, `testmodels`, `parentpom`, `argouml`, `test-i18-properties` and then everything else including scanning the Gerrithub job.
+
 
 ### Credentials in Jenkins
 In the Store scoped to Jenkins, in the Global credentials do Add Credentials for these three credentials:
