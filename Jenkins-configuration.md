@@ -5,7 +5,7 @@ This is the description of how the Jenkins server is set up. The Jenkins server 
 The current configuration will:
 * Build a gerrit change immediately when it is posted,
 * Trigger a build of a merged change on master within the hour.
-* Find new projects in the argouml-tigris-org organization within 8 hours.
+* Find new projects in the argouml-tigris-org organization within a day.
 
 ## How the Jenkins server is set up
 
