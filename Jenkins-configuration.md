@@ -1,20 +1,13 @@
 # The Jenkins server
 
-## Purpose and what you can expect
+This is the description of how the Jenkins server is set up. The Jenkins server build and updates the mvn site and deploy of snapshots based on the master branches. It also verifies changes in gerrithub.
 
-Verification of gerrithub changes polled every 8 hours.
-
-Update of mvn site and deploy of snapshots.
+The current configuration will:
+* Build a gerrit change immediately when it is posted,
+* Trigger a build of a merged change on master within the hour.
+* Find new projects in the argouml-tigris-org organization within 8 hours.
 
 ## How the Jenkins server is set up
-
-### Using vagrant and ansible:
-
-1. The argouml-gen repo, setup/vbox contains an 01_install.sh that contains the required pckages.
-2. Use vagrant to set-up and start.
-3. Add credentials to Jenkins (see below).
-
-### Using the snap of jenkins:
 
 This currently requires the latest/beta channel of Jenkins (2.325) because of problems with getting a working set of modules loaded in Jenkins.
 
@@ -48,7 +41,7 @@ This currently requires the latest/beta channel of Jenkins (2.325) because of pr
 1. Create the credentials according to the description below.
 1. Create the volume maven-repo in docker `docker volume create maven-repo` and set the rights on it `docker run --rm -v maven-repo:/mr maven:3-ibmjava-8 chmod 777 /mr`.
 1. Copy the configuration files:
-   * `sudo cp -r setup/vbox/provisioning/jenkins-jobs/{argouml-for-gerrithub,github-organization} /var/snap/jenkins/current/jobs/`
+   * `sudo cp -r setup/desktop/jenkins-jobs/{gerrithub,github-organization} /var/snap/jenkins/current/jobs/`
 1. In Jenkins: Reload the configuration from disk.
 1. In the `github-organization` job scan and then run the found jobs in the following order: `tools`, `testmodels`, `parentpom`, `argouml`, `test-i18-properties` and then everything else including scanning the Gerrithub job.
 
