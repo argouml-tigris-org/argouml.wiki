@@ -7,7 +7,7 @@ A description on how the moving to github was done.
 * The author information was created so that each tigris username became _The registered Full name at Tigris_ <_username_@tigris.org>
 * trunk became the master branch, all branches (in branches and releases) became branches and tags (in tags) became tags.
 * A tag GITHUB_IMPORT was created in each of the repos to reflect what version that was imported.
-* The www directory is removed. It was created in the organizations www archive where it is stored as old pages. The repo name for this is argouml-tigris-org.github.io and the location is tigris/repository name. See https://argouml-tigris-org.github.io/. This was done after the impor so you can see that it was then removed from the repository as a commit.
+* The www directory is removed. It was created in the organizations www archive where it is stored as old pages. The repo name for this is argouml-tigris-org.github.io and the location is tigris/repository name. See https://argouml-tigris-org.github.io/. This was done after the import so you can see that it was then removed from the repository as a commit.
 
 ## Exceptions
 
