@@ -31,13 +31,15 @@ We have nothing except [the very old stuff in the Github Pages of the organizati
 New issues are created as issues per repository on github. All old issues from argouml.tigris.org project are archived [in the GITHUB_IMPORT release in **argouml** repository](/argouml-tigris-org/argouml/releases/tag/GITHUB_IMPORT).
 
 # Lists of members, Mailing lists
-We have no new mailing lists. Instead a [Dev Teams in the argouml-tigris-org organization on Github](https://github.com/orgs/argouml-tigris-org/teams/dev).
+We have no new mailing lists. Instead [Discussions is enabled in the argouml repo](https://github.com/argouml-tigris-org/argouml/discussions) and a [Dev Teams in the argouml-tigris-org organization on Github](https://github.com/orgs/argouml-tigris-org/teams/dev).
 
 Rationale: The old mailing lists at Tigris cannot be easily moved and is probably mostly stale mail addresses.
 
 # Published built information
-Snapshots are published to Maven repository. Maven sites are published in Github Pages at https://argouml-tigris-org.github.io/.
-Linus Tolke has the sonatype account and is running the host that does this. Scripts are in the **argouml-gen** repository. 
+Snapshots are published to Maven repository. 
+Linus Tolke has the sonatype account and is running the host that does this.
+Maven sites are published in Github Pages at https://argouml-tigris-org.github.io/ see [the index](https://argouml-tigris-org.github.io/sites.html).
+Scripts for this are in the **argouml-gen** repository. 
 This replaces the old build server scripts storing information in the argouml-stats.tigris.org project.
 
 # Unclear
