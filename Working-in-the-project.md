@@ -25,10 +25,10 @@ Host review.gerrithub.io
 1. Do the changes in the code.
 1. Build `mvn compile`, test `mvn test`.
 1. Run (if you `cd ..` to the top) `( cd argouml/src/argouml-build && mvn java:exec )` or `( cd argouml-idl && mvn java:exec )` perhaps preceeded with `( cd argouml && mvn install )`).
-1. Commit the change (`git commit -a`) in each of the repositories modified.
+1. Commit the change (`git commit -a`) in each of the repositories modified. Change-Id is added automatically to the commit from a hook set up by repo.
 1. `repo upload` # Upload your work for review. Each commit will be in its own change so make a single commit in each repo for each change.
 1. Within an hour the automatic verifier should have compiled and run all tests and mark the change as Verified.  You will get mails with the progress. If not, mail Linus that is monitoring this.
-1. Monitor any comments on the change at https://review.gerrithub.io. To address these, make more changes, `git commit --amend` and `repo upload` an update of the change.
+1. Monitor any comments on the change at https://review.gerrithub.io. To address these, make more changes, `git commit --amend` and `repo upload` an update of the change preserving the Change-Id.
 1. Eventually the change is Verified, Code-Reviewed, and Submitted. If a change is not Verified, commented or Code-Reviewed and Submitted, mail Linus.
 1. For details on how to rebase, move around between branches to work on other changes while waiting, or abandon a change, see the repo documentation (`repo help`).
 
