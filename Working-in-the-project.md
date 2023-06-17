@@ -19,13 +19,15 @@ Host review.gerrithub.io
 
 # Normal development cycle
 1. `repo sync` # to get all recent changes for all projects.
-1. `repo start `_your_local_topic_branch_name_` --all` # Create a branch to work on. If you know that your change only affects a limited set of projects, you specify them `repo start `_your_local_topic_branch_name_` argouml-idl argouml-i18n-de`
+1. `repo start YOUR_LOCAL_TOPIC_BRANCH_NAME --all` # Create a branch to work on.
+   If you know that your change only affects a limited set of projects, you specify them after the branch name `repo start YOUR_LOCAL_TOPIC_BRANCH_NAME argouml-idl argouml-i18n-de` instead of `--all`.
 1. `cd argouml` # Work in the projects in turn.
 1. Do the changes in the code.
-1. Build (`mvn compile`), test (`mvn test` or `( cd argouml/src/argouml-build && mvn java:exec )` or `( cd argouml-idl && mvn java:exec )` perhaps preceeded with `( cd argouml && mvn install )`).
-1. Commit the change (`git commit -a`).
+1. Build `mvn compile`, test `mvn test`.
+1. Run (if you `cd ..` to the top) `( cd argouml/src/argouml-build && mvn java:exec )` or `( cd argouml-idl && mvn java:exec )` perhaps preceeded with `( cd argouml && mvn install )`).
+1. Commit the change (`git commit -a`) in each of the repositories modified.
 1. `repo upload` # Upload your work for review.
-1. Within an hour the automatic verifier should have compiled and run all tests and mark the change as Verified.  You will get mails with the progress. If not, mail Linus that is monitoring this.
+1. Within an hour the automatic verifyer should have compiled and run all tests and mark the change as Verified.  You will get mails with the progress. If not, mail Linus that is monitoring this.
 1. Monitor any comments on the change at https://review.gerrithub.io. To address these, make more changes, `git commit --amend` and `repo upload` an update of the change.
 1. Eventually the change is Verified, Code-Reviewed, and Submitted. If a change is not Verified, commented or Code-Reviewed and Submitted, mail Linus.
 1. For details on how to rebase, move around between branches to work on other changes while waiting, or abandon a change, see the repo documentation (`repo help`).
