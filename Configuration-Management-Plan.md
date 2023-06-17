@@ -15,17 +15,20 @@ Additional features include:
 
 List of repositories in the **manifest** repository. The format is a `repo` input file.
 
-Changes are discussed, reviewed and verified at gerrithub before submit to the master branch. Verification is done by a host (virtual box) that is run by Linus Tolke. For the time being, submit is done by Linus Tolke.
+Changes are discussed, reviewed and verified at gerrithub before submit to the master branch. Verification is done by a host that is run by Linus Tolke. For the time being, submit is done by Linus Tolke.
 
 Any pull requests on Github will be imported to gerrithub, verified and reviewed there.
 
 # Instructions for developers of ArgoUML
-[Wiki in the argouml-tigris-org/argouml project](https://github.com/argouml-tigris-org/argouml/wiki) referenced from README.md at the top of each project. This is the go-to location for developer information. It contains links to instructions and notes.
+[Wiki in the argouml-tigris-org/argouml project](https://github.com/argouml-tigris-org/argouml/wiki) (this wiki) referenced from README.md at the top of each project. This is the go-to location for developer information. It contains links to instructions and notes.
 
 Instructions in web-page form are available in the Github pages of the organization https://argouml-tigris-org.github.io/. Changes to the web-pages are reviewed and discussed as Pull requests on github for the **argouml-tigris-org.github.io** repository.
 
 # Information for users
 We have nothing except [the very old stuff in the Github Pages of the organization such as Tour](https://argouml-tigris-org.github.io/tigris/argouml/tours/). The very old stuff comes from the web pages of the argouml.tigris.org project. The www.argouml-users.net site with Forum is no longer working.
+
+# Artifacts required for building
+There are some artifacts that the build rely on, old jar files that may or may not be possible to recreate. They are published from a maven2 repository published at https://argouml-tigris-org.github.io/tigris/maven2 from the argouml-tigris-org.github.io repository. The profiles are published at https://argouml-tigris-org.github.io/profiles from the argouml-tigris-org.github.io. http://argouml.org is pointing to https://argouml-tigris-org.github.io/ so old references to the profiles using http://argouml.org/profiles should work. Alas we discovered a problem when redirecting from http to https so old versions of argouml will not handle this correctly. 
 
 # Issues
 New issues are created as issues per repository on github. All old issues from argouml.tigris.org project are archived [in the GITHUB_IMPORT release in **argouml** repository](/argouml-tigris-org/argouml/releases/tag/GITHUB_IMPORT).
